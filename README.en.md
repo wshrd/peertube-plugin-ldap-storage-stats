@@ -21,6 +21,8 @@ LDAP connection (URL, bind DN, search base, filter) is read from **peertube-plug
 
 ## Install
 
+The built client (`dist/admin-settings.js`) is committed to the repository — no build step is required.
+
 From the PeerTube instance directory:
 
 ```bash
@@ -33,9 +35,6 @@ Or from a git clone:
 
 ```bash
 git clone <your-repo-url> peertube-plugin-ldap-storage-stats
-cd peertube-plugin-ldap-storage-stats
-npm install
-npm run build
 # then plugin:install with --plugin-path as above
 ```
 
@@ -92,6 +91,8 @@ Examples:
 npm install
 npm run build   # client/admin-settings.js → dist/admin-settings.js
 ```
+
+After editing `client/`, rebuild `dist/` and commit it — PeerTube loads the built file.
 
 Layout:
 

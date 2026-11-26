@@ -21,6 +21,8 @@ English: [README.en.md](./README.en.md)
 
 ## Установка
 
+Собранный клиент (`dist/admin-settings.js`) уже включён в репозиторий — сборка при установке не требуется.
+
 Из каталога PeerTube:
 
 ```bash
@@ -33,9 +35,6 @@ sudo -u peertube NODE_CONFIG_DIR=/var/www/peertube/config NODE_ENV=production \
 
 ```bash
 git clone <url-репозитория> peertube-plugin-ldap-storage-stats
-cd peertube-plugin-ldap-storage-stats
-npm install
-npm run build
 # затем plugin:install с --plugin-path как выше
 ```
 
@@ -92,6 +91,8 @@ journalctl -u peertube -f | grep ldap-storage-stats
 npm install
 npm run build   # client/admin-settings.js → dist/admin-settings.js
 ```
+
+После правок в `client/` пересоберите `dist/` и закоммитьте его — PeerTube грузит именно собранный файл.
 
 Структура:
 
