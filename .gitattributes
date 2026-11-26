@@ -1,0 +1,6 @@
+# Normalize line endings: always store LF in the repository and in the working tree.
+* text=auto eol=lf
+
+# Windows scripts must keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf

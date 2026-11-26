@@ -1,0 +1,41 @@
+{
+  "name": "peertube-plugin-ldap-storage-stats",
+  "description": "Storage statistics by LDAP department for PeerTube",
+  "version": "0.1.0",
+  "author": {
+    "name": "PeerTube Admin"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "engine": {
+    "peertube": ">=8.0.0"
+  },
+  "library": "./main.js",
+  "clientScripts": [
+    {
+      "script": "dist/admin-settings.js",
+      "scopes": [
+        "common"
+      ]
+    }
+  ],
+  "css": [],
+  "staticDirs": {},
+  "homepage": "https://github.com/wshrd/peertube-plugin-ldap-storage-stats",
+  "bugs": "https://github.com/wshrd/peertube-plugin-ldap-storage-stats/issues",
+  "scripts": {
+    "build": "node ./scripts/build.js"
+  },
+  "translations": {
+    "en-US": "./languages/en.json",
+    "ru-RU": "./languages/ru.json"
+  },
+  "dependencies": {
+    "ldapjs": "^3.0.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.9"
+  }
+}
