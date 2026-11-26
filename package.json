@@ -1,11 +1,26 @@
 {
   "name": "peertube-plugin-ldap-storage-stats",
-  "description": "Storage statistics by LDAP department for PeerTube",
-  "version": "0.1.0",
+  "description": "Storage and video usage statistics grouped by any LDAP/AD attribute for PeerTube",
+  "version": "1.0.0",
   "author": {
-    "name": "PeerTube Admin"
+    "name": "wshrd",
+    "url": "https://github.com/wshrd"
   },
   "license": "MIT",
+  "keywords": [
+    "peertube",
+    "peertube-plugin",
+    "ldap",
+    "active-directory",
+    "ad",
+    "department",
+    "storage",
+    "statistics"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wshrd/peertube-plugin-ldap-storage-stats.git"
+  },
   "engines": {
     "node": ">=20.0.0"
   },
